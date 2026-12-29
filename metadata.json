@@ -1,0 +1,6 @@
+{
+  "name": "PC Master Lab 3D",
+  "description": "Детальный 3D-симулятор сборки, ремонта и разгона ПК в неоновой мастерской FLUX с реалистичными поломками, BIOS, бенчмарком и заказами на ремонт.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
